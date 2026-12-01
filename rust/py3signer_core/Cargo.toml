@@ -8,7 +8,7 @@ name = "py3signer_core"
 crate-type = ["cdylib", "rlib"]  # Added rlib for examples
 
 [dependencies]
-pyo3 = { version = "0.28.2", features = ["extension-module"] }
+pyo3 = "0.30.1"
 blst = "0.3.16"
 sha2 = "0.10.9"
 hex = "0.4.3"
