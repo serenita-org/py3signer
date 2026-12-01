@@ -24,7 +24,7 @@ repos:
         args: [--fix, --exit-non-zero-on-fix]
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v1.19.1
+    rev: v2.4.1
     hooks:
     -   id: mypy
         exclude: "scripts/.*\\.py$"
@@ -43,7 +43,7 @@ repos:
 
   - repo: https://github.com/astral-sh/uv-pre-commit
     # uv version.
-    rev: 0.8.24
+    rev: 0.13.7
     hooks:
       - id: uv-lock
       - id: uv-export
@@ -54,7 +54,7 @@ repos:
         args: ["--dev", "--output-file=requirements-dev.txt"]
 
   - repo: https://github.com/bnjbvr/cargo-machete
-    rev: v0.9.1
+    rev: v0.9.2
     hooks:
     - id: cargo-machete
 
