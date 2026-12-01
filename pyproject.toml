@@ -22,7 +22,6 @@ py3signer = "py3signer.cli:main"
 [tool.maturin]
 module-name = "py3signer_core"
 manifest-path = "rust/py3signer_core/Cargo.toml"
-features = ["pyo3/extension-module"]
 
 [dependency-groups]
 dev = [
@@ -57,4 +56,4 @@ strict = true
 
 [tool.uv]
 required-version = "~=0.13.5"
-exclude-newer = "7 days"
+#exclude-newer = "7 days"
